@@ -56,6 +56,13 @@ flowchart LR
     Host -->|HTTP / Port-Forward| Ingress
     Ingress --> Svc --> Workloads --> Storage
 ```
+## ⚙️ Prerequisites & Tested Environment
+To run the examples in this repository smoothly, ensure your local environment meets the following baseline:
+
+ - OS: Windows 11 with WSL2 (Ubuntu 24.04 LTS) or native Ubuntu Linux (x86_64 / arm64)
+ - Memory / CPU: 8 GB RAM minimum (16 GB recommended), 2+ vCPUs
+ - Kubernetes: K3s v1.34+ (or compatible lightweight Kubernetes distribution)
+ - CLI Tools: kubectl, helm (v3.14+), curl, git
 
 ## 3. Repository Structure
 This repository contains the configuration files and deployment manifests accompanying the book **[Kubernetes and Helm: A Primer] on Amazon**. Below is an overview of the directory structure and root files:
