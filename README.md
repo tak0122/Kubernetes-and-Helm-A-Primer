@@ -1,6 +1,6 @@
-# [Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L) — Companion Repository
+# [Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L) (Amazon Kindle Book) — Companion Repository
 
-Official companion repository containing Kubernetes manifests, Helm charts, configuration files, and step-by-step lab resources for ***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)***.
+Official companion repository containing Kubernetes manifests, configuration files, and step-by-step lab resources for ***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)***.
 
 <p align="center">
   <a href="https://www.amazon.com/dp/B0HQ5QPP5L" target="_blank">
