@@ -55,7 +55,7 @@ flowchart LR
     Helm -->|Deploy / Upgrade| K3s
     Host -->|HTTP / Port-Forward| Ingress
     Ingress --> Svc --> Workloads --> Storage
-
+```
 
 ## 3. Repository Structure
 This repository contains the configuration files and deployment manifests accompanying the book **[Kubernetes and Helm: A Primer] on Amazon**. Below is an overview of the directory structure and root files:
