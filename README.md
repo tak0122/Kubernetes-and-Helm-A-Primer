@@ -8,6 +8,12 @@ Official companion repository containing Kubernetes manifests, Helm charts, conf
   </a>
 </p>
 
+[![Kindle Edition](https://img.shields.io/badge/Amazon-Kindle_Edition-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HQ5QPP5L)
+[![Paperback](https://img.shields.io/badge/Paperback_(7x10)-Coming_Soon-blue?style=for-the-badge)](#about-the-book)
+[![K3s](https://img.shields.io/badge/Kubernetes-K3s_v1.34+-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://k3s.io/)
+[![Helm](https://img.shields.io/badge/Helm-v3+-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://helm.sh/)
+
+
 ## 1. Book information
 📖 **Want to master the deployment and hands-on architecture behind these manifests?**  
 Check out the complete the 563-page book for this repository: **[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)**  on Amazon.
