@@ -14,9 +14,17 @@ Official companion repository containing Kubernetes manifests, Helm charts, conf
 [![Helm](https://img.shields.io/badge/Helm-v3+-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://helm.sh/)
 
 
-## 1. Book information
-📖 **Want to master the deployment and hands-on architecture behind these manifests?**  
-Check out the complete the 563-page book for this repository: **[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)**  on Amazon.
+## 1. 📖 About the Book
+***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)*** is a hands-on, end-to-end guide designed for developers, students, and engineers who want to master container orchestration without expensive cloud cluster bills.
+
+Using a lightweight, reproducible local lab environment (**Windows 11 WSL2 / Linux + single-node K3s**), this book walks you step-by-step from core Kubernetes primitives to packaging and deploying real-world multi-tier applications with Helm.
+
+### What You Will Build & Learn
+* **Lightweight Local Cluster Setup:** Provision a reproducible K3s environment on WSL2 or a single Linux VM.
+* **Core Kubernetes Workloads:** Master Pods, Deployments, ReplicaSets, Services, ConfigMaps, Secrets, and Ingress.
+* **Persistent Storage:** Configure `local-path` StorageClasses, PersistentVolumes (PV), and PersistentVolumeClaims (PVC).
+* **Helm Package Management:** Install, upgrade, roll back, and customize third-party applications using Helm repositories and OCI registries.
+* **Custom Helm Chart Development:** Author your own parameterized templates (`Chart.yaml`, `values.yaml`, `_helpers.tpl`) and deploy complete application stacks.
 
 <p align="center">
   Book "Kubernetes and Helm: A Primer"<br>
@@ -24,6 +32,9 @@ Check out the complete the 563-page book for this repository: **[Kubernetes and 
     <img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81KfWG2hexL._SL1500_.jpg" alt="Kubernetes and Helm: A Primer" width="300">
   </a>
 </p>
+
+👉 **Get the Book:**
+* **Amazon.com (US):** [Kindle Edition](https://www.amazon.com/dp/B0HQ5QPP5L) *(7×10" Paperback coming soon)*
 
 ## 2. Repository Structure
 This repository contains the configuration files and deployment manifests accompanying the book **[Kubernetes and Helm: A Primer] on Amazon**. Below is an overview of the directory structure and root files:
