@@ -34,7 +34,8 @@ Using a lightweight, reproducible local lab environment (**Windows 11 WSL2 / Lin
 </p>
 
 👉 **Get the Book:**
-* **Amazon.com (US):** [Kindle Edition](https://www.amazon.com/dp/B0HQ5QPP5L) *(7×10" Paperback coming soon)*
+* **Amazon.com (US):** [Kindle Edition](https://www.amazon.com/dp/B0HQ5QPP5L)
+* **Amazon.com (US):** [7×10" Paperback](https://www.amazon.com/dp/B0HVP6S931)
 
 ## 2. 🏗️ Lab Architecture Overview
 
