@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.amazon.com/dp/B0HQ5QPP5L" target="_blank">
-    <img src=".github/assets/Module-1.png" alt="Kubernetes and Helm: A Primer — Homelab & Microservices Guide" width="100%">
+    <img src=".github/assets/Module-1.jpeg" alt="Kubernetes and Helm: A Primer — Homelab & Microservices Guide" width="100%">
   </a>
 </p>
 
