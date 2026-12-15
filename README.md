@@ -29,7 +29,7 @@ Using a lightweight, reproducible lab environment (**Windows 11 WSL2 / Linux + s
 <p align="center">
   <strong>Kubernetes and Helm: A Primer</strong> (Kindle Edition &amp; 426-Page 7" × 10" Print Paperback)<br>
   <a href="https://www.amazon.com/dp/B0HVP6S931">
-    <img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81KfWG2hexL._SL1500_.jpg" alt="Kubernetes and Helm: A Primer" width="300">
+    <img src=".github/assets/3d.jpg" alt="Kubernetes and Helm: A Primer — Homelab & Microservices Guide" width="100%">
   </a>
 </p>
 
