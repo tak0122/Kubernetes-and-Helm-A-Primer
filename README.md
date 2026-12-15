@@ -1,41 +1,41 @@
-# [Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L) (Amazon Kindle Book) — Companion Repository
+# [Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L) — Companion Repository
 
-Official companion repository containing Kubernetes manifests, configuration files, and step-by-step lab resources for ***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)***.
+**Build your own lightweight Kubernetes & Helm homelab—no expensive cloud bills required.** This repository provides all Kubernetes manifests, Helm charts, and lab resources for the **426-page hands-on guide**, ***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)***, showing you how to spin up a reproducible K3s cluster on your own machine and experiment with real microservice applications—including **NGINX, WordPress, Nextcloud, MongoDB, and Redis**—step by step.
 
 <p align="center">
   <a href="https://www.amazon.com/dp/B0HQ5QPP5L" target="_blank">
-    <img src=".github/assets/Module-1.png" alt="Kubernetes and Helm: A Primer" width="100%">
+    <img src=".github/assets/Module-1.png" alt="Kubernetes and Helm: A Primer — Homelab & Microservices Guide" width="100%">
   </a>
 </p>
 
 [![Kindle Edition](https://img.shields.io/badge/Amazon-Kindle_Edition-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HQ5QPP5L)
-[![Paperback](https://img.shields.io/badge/Paperback_(7x10)-Coming_Soon-blue?style=for-the-badge)](#about-the-book)
+[![Paperback](https://img.shields.io/badge/Paperback_(7x10)-426_Pages_Available-blue?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HVP6S931)
 [![K3s](https://img.shields.io/badge/Kubernetes-K3s_v1.34+-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://k3s.io/)
 [![Helm](https://img.shields.io/badge/Helm-v3+-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://helm.sh/)
 
 
 ## 1. 📖 About the Book
-***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)*** is a hands-on, end-to-end guide designed for developers, students, and engineers who want to master container orchestration without expensive cloud cluster bills.
+***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)*** is a practical, 426-page hands-on guide designed for developers, students, and engineers who want to build their own **Kubernetes & Helm homelab** and experiment with **microservice applications** without expensive cloud cluster bills.
 
-Using a lightweight, reproducible local lab environment (**Windows 11 WSL2 / Linux + single-node K3s**), this book walks you step-by-step from core Kubernetes primitives to packaging and deploying real-world multi-tier applications with Helm.
+Using a lightweight, reproducible lab environment (**Windows 11 WSL2 / Linux + single-node K3s**), this book walks you step-by-step from setting up your cluster to deploying, connecting, and testing real-world microservice stacks with Helm.
 
-### What You Will Build & Learn
-* **Lightweight Local Cluster Setup:** Provision a reproducible K3s environment on WSL2 or a single Linux VM.
-* **Core Kubernetes Workloads:** Master Pods, Deployments, ReplicaSets, Services, ConfigMaps, Secrets, and Ingress.
-* **Persistent Storage:** Configure `local-path` StorageClasses, PersistentVolumes (PV), and PersistentVolumeClaims (PVC).
-* **Helm Package Management:** Install, upgrade, roll back, and customize third-party applications using Helm repositories and OCI registries.
-* **Custom Helm Chart Development:** Author your own parameterized templates (`Chart.yaml`, `values.yaml`, `_helpers.tpl`) and deploy complete application stacks.
+### What You Will Build & Experiment With
+- **Lightweight K3s Homelab Setup:** Provision a reproducible K3s cluster on Windows 11 WSL2 or a single Linux VM—so you can test, break, and rebuild safely at zero cloud cost.
+- **Core Kubernetes Workloads:** Master Pods, Deployments, ReplicaSets, Services, ConfigMaps, Secrets, and Ingress routing.
+- **Persistent Storage:** Configure `local-path` StorageClasses, PersistentVolumes (PV), and PersistentVolumeClaims (PVC) for stateful services.
+- **Real Microservice Stacks with Helm:** Deploy, upgrade, roll back, and customize multi-tier applications—including **NGINX, WordPress, Nextcloud, MongoDB, and Redis**—using Helm repositories and OCI registries.
+- **Custom Helm Chart Development:** Author your own parameterized templates (`Chart.yaml`, `values.yaml`, `_helpers.tpl`) to package and manage your own microservice workloads.
 
 <p align="center">
-  Book "Kubernetes and Helm: A Primer"<br>
-  <a href="https://www.amazon.com/dp/B0HQ5QPP5L">
+  <strong>Kubernetes and Helm: A Primer</strong> (Kindle Edition &amp; 426-Page 7" × 10" Print Paperback)<br>
+  <a href="https://www.amazon.com/dp/B0HVP6S931">
     <img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81KfWG2hexL._SL1500_.jpg" alt="Kubernetes and Helm: A Primer" width="300">
   </a>
 </p>
 
 👉 **Get the Book:**
-* **Amazon.com (US):** [Kindle Edition](https://www.amazon.com/dp/B0HQ5QPP5L)
-* **Amazon.com (US):** [7×10" Paperback](https://www.amazon.com/dp/B0HVP6S931)
+- **Amazon.com (US) — Kindle Edition (560 Pages) (Free on Kindle Unlimited):** [https://www.amazon.com/dp/B0HQ5QPP5L](https://www.amazon.com/dp/B0HQ5QPP5L)
+- **Amazon.com (US) — 7" × 10" Print Paperback (426 Pages):** [https://www.amazon.com/dp/B0HVP6S931](https://www.amazon.com/dp/B0HVP6S931)
 
 ## 2. 🏗️ Lab Architecture Overview
 
