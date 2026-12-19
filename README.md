@@ -1,21 +1,21 @@
 # [Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L) — Companion Repository
 
-**Build your own lightweight Kubernetes & Helm homelab—no expensive cloud bills required.** This repository provides all Kubernetes manifests, Helm charts, and lab resources for the **426-page hands-on guide**, ***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)***, showing you how to spin up a reproducible K3s cluster on your own machine and experiment with real microservice applications—including **NGINX, WordPress, Nextcloud, MongoDB, and Redis**—step by step.
+**Build your own lightweight Kubernetes & Helm homelab—no expensive cloud bills required.** This repository provides all Kubernetes manifests, Helm charts, and lab resources for the **560-page hands-on guide pm eBook**, ***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L?maas=maas_adg_BA012AF2E1EB1A9F334FC83A8C25D756_afap_abs&ref_=aa_maas&tag=maas)***, showing you how to spin up a reproducible K3s cluster on your own machine and experiment with real microservice applications—including **NGINX, WordPress, Nextcloud, MongoDB, and Redis**—step by step.
 
 <p align="center">
-  <a href="https://www.amazon.com/dp/B0HQ5QPP5L" target="_blank">
+  <a href="[https://www.amazon.com/dp/B0HQ5QPP5L](https://www.amazon.com/dp/B0HQ5QPP5L?maas=maas_adg_BA012AF2E1EB1A9F334FC83A8C25D756_afap_abs&ref_=aa_maas&tag=maas)" target="_blank">
     <img src=".github/assets/Module-1.jpeg" alt="Kubernetes and Helm: A Primer — Homelab & Microservices Guide" width="100%">
   </a>
 </p>
 
-[![Kindle Edition](https://img.shields.io/badge/Amazon-Kindle_Edition-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HQ5QPP5L)
-[![Paperback](https://img.shields.io/badge/Paperback_(7x10)-426_Pages_Available-blue?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HVP6S931)
+[![Kindle Edition](https://img.shields.io/badge/Amazon-Kindle_Edition-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HQ5QPP5L?maas=maas_adg_BA012AF2E1EB1A9F334FC83A8C25D756_afap_abs&ref_=aa_maas&tag=maas)
+[![Paperback](https://img.shields.io/badge/Paperback_(7x10)-426_Pages_Available-blue?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HVP6S931/?maas=maas_adg_8A6C8E29EEB339BB24217644D2D0B739_afap_abs&ref_=aa_maas&tag=maas)
 [![K3s](https://img.shields.io/badge/Kubernetes-K3s_v1.34+-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://k3s.io/)
 [![Helm](https://img.shields.io/badge/Helm-v3+-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://helm.sh/)
 
 
 ## 1. 📖 About the Book
-***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L)*** is a practical, 426-page hands-on guide designed for developers, students, and engineers who want to build their own **Kubernetes & Helm homelab** and experiment with **microservice applications** without expensive cloud cluster bills.
+***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L?maas=maas_adg_BA012AF2E1EB1A9F334FC83A8C25D756_afap_abs&ref_=aa_maas&tag=maas)*** is a practical, 426-page hands-on guide designed for developers, students, and engineers who want to build their own **Kubernetes & Helm homelab** and experiment with **microservice applications** without expensive cloud cluster bills.
 
 Using a lightweight, reproducible lab environment (**Windows 11 WSL2 / Linux + single-node K3s**), this book walks you step-by-step from setting up your cluster to deploying, connecting, and testing real-world microservice stacks with Helm.
 
@@ -28,14 +28,14 @@ Using a lightweight, reproducible lab environment (**Windows 11 WSL2 / Linux + s
 
 <p align="center">
   <strong>Kubernetes and Helm: A Primer</strong> (Kindle Edition &amp; 426-Page 7" × 10" Print Paperback)<br>
-  <a href="https://www.amazon.com/dp/B0HVP6S931">
+  <a href="https://www.amazon.com/dp/B0HVP6S931/?maas=maas_adg_8A6C8E29EEB339BB24217644D2D0B739_afap_abs&ref_=aa_maas&tag=maas">
     <img src=".github/assets/3d.jpg" alt="Kubernetes and Helm: A Primer — Homelab & Microservices Guide" width="100%">
   </a>
 </p>
 
 👉 **Get the Book:**
-- **Amazon.com (US) — Kindle Edition (560 Pages) (Free on Kindle Unlimited):** [https://www.amazon.com/dp/B0HQ5QPP5L](https://www.amazon.com/dp/B0HQ5QPP5L)
-- **Amazon.com (US) — 7" × 10" Print Paperback (426 Pages):** [https://www.amazon.com/dp/B0HVP6S931](https://www.amazon.com/dp/B0HVP6S931)
+- **Amazon.com (US) — Kindle Edition (560 Pages) (Free on Kindle Unlimited):** [https://www.amazon.com/dp/B0HQ5QPP5L](https://www.amazon.com/dp/B0HQ5QPP5L?maas=maas_adg_BA012AF2E1EB1A9F334FC83A8C25D756_afap_abs&ref_=aa_maas&tag=maas)
+- **Amazon.com (US) — 7" × 10" Print Paperback (426 Pages):** [https://www.amazon.com/dp/B0HVP6S931](https://www.amazon.com/dp/B0HVP6S931/?maas=maas_adg_8A6C8E29EEB339BB24217644D2D0B739_afap_abs&ref_=aa_maas&tag=maas)
 
 ## 2. 🏗️ Lab Architecture Overview
 
