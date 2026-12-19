@@ -1,4 +1,4 @@
-# [Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L) — Companion Repository
+# [Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L?maas=maas_adg_BA012AF2E1EB1A9F334FC83A8C25D756_afap_abs&ref_=aa_maas&tag=maas) — Companion Repository
 
 **Build your own lightweight Kubernetes & Helm homelab—no expensive cloud bills required.** This repository provides all Kubernetes manifests, Helm charts, and lab resources for the **560-page hands-on guide pm eBook**, ***[Kubernetes and Helm: A Primer](https://www.amazon.com/dp/B0HQ5QPP5L?maas=maas_adg_BA012AF2E1EB1A9F334FC83A8C25D756_afap_abs&ref_=aa_maas&tag=maas)***, showing you how to spin up a reproducible K3s cluster on your own machine and experiment with real microservice applications—including **NGINX, WordPress, Nextcloud, MongoDB, and Redis**—step by step.
 
